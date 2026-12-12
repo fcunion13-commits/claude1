@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="en" data-resolution="portrait">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=1080, height=1920" />
+<script src="assets/gsap.min.js"></script>
+<script src="timings.js"></script>
+<link rel="stylesheet" href="assets/story.css" />
+<style>
+#vig { position:absolute; inset:0; pointer-events:none; background: radial-gradient(ellipse at 50% 45%, rgba(0,0,0,0) 50%, rgba(5,2,12,.6) 100%); }
+#flash { position:absolute; inset:0; background:#f2e6ff; opacity:0; pointer-events:none; }
+#glitch { position:absolute; inset:0; opacity:0; pointer-events:none; mix-blend-mode:screen;
+  background: repeating-linear-gradient(0deg, rgba(180,92,255,.0) 0 22px, rgba(180,92,255,.55) 22px 30px, rgba(80,255,240,.0) 30px 61px, rgba(80,255,240,.35) 61px 66px); }
+.hook { position:absolute; left:40px; right:40px; top:220px; text-align:center; opacity:0; font:900 84px/1.08 "Inter",sans-serif; color:#fff; -webkit-text-stroke: 14px #000; paint-order: stroke fill; text-shadow: 0 8px 0 rgba(0,0,0,.4); }
+.hook span { color:#c88aff; }
+.spk { position:absolute; left:50%; top:1065px; transform:translateX(-50%); opacity:0; padding:6px 18px; border-radius:10px; background:rgba(20,10,30,.75); color:#d9b8ff; font:800 30px "Inter",sans-serif; letter-spacing:3px; white-space:nowrap; }
+.spk.gold { color:#ffd27a; }
+</style>
+</head>
+<body>
+<div id="root" data-composition-id="main" data-start="0" data-duration="71.991" data-width="1080" data-height="1920" data-sync-total>
+  <canvas id="gl" width="1080" height="1920"></canvas>
+  <div id="vig"></div><div id="glitch"></div><div id="flash"></div>
+  <div id="caps"></div>
+  <div id="hook" class="hook">Everyone knelt…<br><span>except him</span> 😳</div>
+  <div id="q" class="endq">Should Ren listen<br>to <span>the voice?</span> 👇</div>
+  <div id="follow" class="follow">Follow for the next town 🏘️</div>
+  <audio id="music" class="clip" src="assets/music.wav" data-start="0" data-duration="71.991" data-volume="0.22" data-fade-out="2" data-sync-total></audio>
+  <audio id="vo" class="clip" src="assets/voice.wav" data-start="0" data-duration="71.991" data-volume="1" data-sync-total></audio>
+</div>
+<script src="assets/scene.js"></script>
+</body>
+</html>
