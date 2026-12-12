@@ -121,3 +121,16 @@ Use `scripts/look2.js` and `scripts/creatures.js` on top of `lib3d.js` (example:
 - Camera: characters fill a third to half of the frame, a cut every 1–2 s, and `shake(cam, t, amt)` on impacts. HTML overlays `#speed` (speed lines), `#vig`, `#flash`.
 - **"HUSS!" meme moment:** a fast grind sequence (training, working) where the narrator chants "Huss, huss, huss!" (script `text` "Huss!", `say` "Hush, hush, hush!", speed 1.25–1.3). Add one hard cut plus a big tilted yellow `HUSS!` text pop, a flash, speed lines and shake per word. Optionally end with a tiny cute "huss!" from a side character.
 - Cost: about 56 s of render time per second of video (~50 min for 50 s). Render in the background.
+
+## Roblox production (since Dec 2026) – cinematic style
+Scenes can be built in Roblox Studio on the owner's PC (Roblox_Studio MCP in a local Claude Code session). The cloud session writes
+`ROBLOX_BRIEF.md` (shot list timed to the voice), the owner records one portrait take (sync = white flash 3 s after Play),
+and the cloud session composites voice, music, captions and effects over it (`videos/en-08-hearts/index.html`: crop/stretch with
+ffmpeg, start at the flash, `<video class="clip">` + overlays).
+Style rules from the owner's reference edit (dark Roblox story edit, Dec 2026):
+- **Moody colour worlds per act** (golden dusk / blue-violet night / red drama), dark surroundings, glow only on story elements.
+- **Faces carry the story:** extreme close-ups (FOV 28–40, face fills the frame), expressions swapped on the beat.
+- Shot vocabulary: wide establishing, over-the-shoulder, low angle for power, face close-up. Slow push-ins, near-static camera.
+- **Cut rhythm accelerates:** 2–4 s per shot at the start, ~1 s near the climax, glitch/flash cuts at the peak.
+- Effects: glowing game-style UI panels (counters, "LEVEL" screens), glitch transitions, particles, shockwave domes, shake on impacts.
+- Never cut in footage from anime, films or other creators – build our own flash montage instead.
