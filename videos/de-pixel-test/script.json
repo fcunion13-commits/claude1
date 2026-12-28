@@ -1,0 +1,6 @@
+{"lead_in":0.1,"tail":0.8,"length_scale":0.9,"noise_scale":0.7,"noise_w":0.9,"pitch":0,"master":true,
+ "colors":{"holzpferd":"a","zehn":"a","troja":"y","mauern":"y","idee":"a"},
+ "segments":[
+  {"id":"hook","text":"Wie konnte ein einziges Holzpferd eine Stadt zerstören, die zehn Jahre lang kein Heer erobern konnte?","pause":0.35},
+  {"id":"troja","text":"Troja. Die Stadt mit den unbezwingbaren Mauern.","pause":0.3},
+  {"id":"idee","text":"Bis ein Mann eine Idee hatte.","pause":0.1}]}
