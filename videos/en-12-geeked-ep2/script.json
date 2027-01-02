@@ -1,0 +1,156 @@
+{
+ "model": "eleven_multilingual_v2",
+ "lead_in": 0.0,
+ "tail": 0.6,
+ "voices": {
+  "narrator": "bIHbv24MWmeRgasZH58o",
+  "boss": "pNInz6obpgDQGcFmaJgB",
+  "exam": "N2lVS1w4EtoT3dr4eOWO"
+ },
+ "settings": {
+  "stability": 0.4,
+  "similarity_boost": 0.8,
+  "style": 0.35,
+  "use_speaker_boost": true
+ },
+ "segments": [
+  {
+   "id": "s1",
+   "text": "You're so fucking geeked... and today is your driving test.",
+   "pause": 0.2
+  },
+  {
+   "id": "s2",
+   "text": "You get in the car. Passenger seat. Someone hands you a clipboard.",
+   "pause": 0.3
+  },
+  {
+   "id": "s3",
+   "text": "The guy behind the wheel is shaking. He thinks you're the examiner.",
+   "pause": 0.2
+  },
+  {
+   "id": "e1",
+   "voice": "exam",
+   "text": "S-should I start the engine?",
+   "pause": 0.2,
+   "settings": {
+    "stability": 0.25,
+    "similarity_boost": 0.8,
+    "style": 0.6,
+    "use_speaker_boost": true
+   }
+  },
+  {
+   "id": "s4",
+   "text": "You nod. Very slowly.",
+   "pause": 0.35
+  },
+  {
+   "id": "s5",
+   "text": "The dog is in the back seat. Nobody asks why.",
+   "pause": 0.4
+  },
+  {
+   "id": "s5b",
+   "text": "He checks the mirror. Then the other mirror. Then the first mirror again.",
+   "pause": 0.35
+  },
+  {
+   "id": "s6",
+   "text": "He drives perfectly. You say one word:",
+   "pause": 0.2
+  },
+  {
+   "id": "s7",
+   "text": "Interesting.",
+   "pause": 0.35
+  },
+  {
+   "id": "e3",
+   "voice": "exam",
+   "text": "Good interesting... or bad interesting?",
+   "pause": 0.35,
+   "settings": {
+    "stability": 0.25,
+    "similarity_boost": 0.8,
+    "style": 0.6,
+    "use_speaker_boost": true
+   }
+  },
+  {
+   "id": "s8",
+   "text": "He panics. He parallel parks for eleven minutes.",
+   "pause": 0.35
+  },
+  {
+   "id": "s9",
+   "text": "You write something on the clipboard. It's a frog.",
+   "pause": 0.3
+  },
+  {
+   "id": "e2",
+   "voice": "exam",
+   "text": "Is... is the frog bad?",
+   "pause": 0.25,
+   "settings": {
+    "stability": 0.25,
+    "similarity_boost": 0.8,
+    "style": 0.6,
+    "use_speaker_boost": true
+   }
+  },
+  {
+   "id": "s10",
+   "text": "You look him dead in the eyes. The frog is vibes.",
+   "pause": 0.35
+  },
+  {
+   "id": "s11",
+   "text": "He starts crying. He failed this test eleven times.",
+   "pause": 0.3
+  },
+  {
+   "id": "s12",
+   "text": "You pass him. He hugs you. The dog passes too.",
+   "pause": 0.4
+  },
+  {
+   "id": "s13",
+   "text": "Then someone knocks on the window. The real examiner.",
+   "pause": 0.2
+  },
+  {
+   "id": "b1",
+   "voice": "boss",
+   "text": "You again?!",
+   "pause": 0.3
+  },
+  {
+   "id": "s14",
+   "text": "It's your boss. He has a second job.",
+   "pause": 0.35
+  },
+  {
+   "id": "b2",
+   "voice": "boss",
+   "text": "Is that... a frog?",
+   "pause": 0.35
+  },
+  {
+   "id": "s15",
+   "text": "You show him the frog. He gets in the back seat.",
+   "pause": 0.35
+  },
+  {
+   "id": "s16",
+   "text": "Three licenses today. None of them yours.",
+   "pause": 0.35
+  },
+  {
+   "id": "s17",
+   "text": "The dog drives home.",
+   "pause": 0.1
+  }
+ ]
+}

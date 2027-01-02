@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="en" data-resolution="portrait">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=1080, height=1920" />
+<script src="assets/gsap.min.js"></script>
+<script src="timings.js"></script>
+<link rel="stylesheet" href="assets/story.css" />
+<style>
+#flash{position:absolute;inset:0;background:#fff;opacity:0;pointer-events:none}
+.wcap{position:absolute;left:30px;right:30px;top:1150px;text-align:center;opacity:0;font:900 84px/1.05 "Inter",sans-serif;color:#fff;-webkit-text-stroke:14px #1a1020;paint-order:stroke fill;text-shadow:0 7px 0 rgba(0,0,0,.35)}
+.wcap .y{color:#ffd23f}
+#hook{position:absolute;left:40px;right:40px;top:230px;text-align:center;opacity:1;font:900 112px/1.0 "Inter",sans-serif;color:#fff;-webkit-text-stroke:18px #1a1020;paint-order:stroke fill;text-shadow:0 9px 0 rgba(0,0,0,.35)}
+#hook .r{color:#ff2a2a;font-size:138px}
+#ep{position:absolute;left:44px;top:120px;padding:8px 22px;background:#ffd23f;border-radius:14px;font:900 44px "Inter",sans-serif;color:#1a1020;box-shadow:0 6px 0 rgba(0,0,0,.3);transform:rotate(-4deg)}
+.stamp{position:absolute;left:50%;top:300px;opacity:0;padding:14px 30px;background:#fff;border-radius:18px;box-shadow:0 8px 0 rgba(0,0,0,.25);font:900 54px "Inter",sans-serif;color:#1a1a2a;white-space:nowrap}
+.stamp b{color:#e5383b}
+</style>
+</head>
+<body>
+<div id="root" data-composition-id="main" data-start="0" data-duration="64.306" data-width="1080" data-height="1920" data-sync-total>
+  <canvas id="gl" width="1080" height="1920"></canvas>
+  <div id="flash"></div>
+  <div id="hook">YOU'RE SO<br><span class="r">F*CKING</span><br>GEEKED</div>
+  <div id="ep">EP 2</div>
+  <div id="s1" class="stamp">DRIVING TEST: <b>TODAY</b></div>
+  <div id="s2" class="stamp">HE THINKS YOU'RE: <b>EXAMINER</b></div>
+  <div id="s3" class="stamp">NOBODY: <b>ASKS</b></div>
+  <div id="s4" class="stamp">MIRROR CHECKS: <b>47</b></div>
+  <div id="s5" class="stamp">PARKING: <b>11 MIN</b></div>
+  <div id="s6" class="stamp">🐸 = <b>VIBES</b></div>
+  <div id="s7" class="stamp">ATTEMPT: <b>#12</b></div>
+  <div id="s8" class="stamp">PASSED <b>✅</b></div>
+  <div id="s9" class="stamp">BOSS: <b>2 JOBS</b></div>
+  <div id="s10" class="stamp">LICENSES: 3 · YOU: <b>0</b></div>
+  <audio id="vo" class="clip" src="assets/voice.wav" data-start="0" data-duration="64.306" data-volume="1" data-sync-total></audio>
+</div>
+<script src="assets/scene.js"></script>
+</body>
+</html>
